@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Expressa+ — Rede Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Expressa+</h1>
+  </header>
+
+  <!-- Formulário de postagem -->
+  <section class="post-form">
+    <form action="processa.php" method="post" enctype="multipart/form-data">
+      <input type="text" name="autor" placeholder="Seu nome" required>
+      <textarea name="msg" placeholder="Escreva algo..." required></textarea>
+      <input type="file" name="imagem" accept="image/*">
+      <button type="submit">Publicar</button>
+    </form>
+  </section>
+
+  <!-- Feed de postagens -->
+  <main class="feed">
+    <?php include("listar.php"); ?>
+  </main>
+</body>
+</html>

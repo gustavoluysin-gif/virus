@@ -1,0 +1,103 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Cabeçalho */
+header {
+  width: 100%;
+  padding: 15px;
+  background: #fff;
+  border-bottom: 1px solid #dbdbdb;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #833ab4;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Formulário */
+.post-form {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px 0;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+}
+
+.post-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.post-form input, .post-form textarea {
+  padding: 10px;
+  border: 1px solid #dbdbdb;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.post-form button {
+  background: linear-gradient(90deg, #833ab4, #fd1d1d, #fcb045);
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.post-form button:hover {
+  opacity: 0.9;
+}
+
+/* Feed */
+.feed {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Post */
+.post {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.post strong {
+  font-size: 14px;
+  color: #262626;
+}
+
+.post p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
